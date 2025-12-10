@@ -1,0 +1,22 @@
+{
+  "name": "math-mastery-app",
+  "version": "1.0.0",
+  "description": "A math practice app for squares, roots, and conversions.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon --exec \"http-server public -c-1\" --ext html,js,css",
+    "start": "http-server public -c-1",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "math",
+    "quiz",
+    "javascript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "nodemon": "^3.1.0"
+  }
+}
